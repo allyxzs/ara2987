@@ -1,0 +1,28 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local-first runtime data — never commit the family chronicle
+*.local.json
+local-data/
+chronicle-export/
+
+# Logs and temporary files
+*.log
+tmp/
+
+
+
+
+
+
+
+
+
+
+
+
